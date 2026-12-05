@@ -14,7 +14,7 @@ Hashnode
 Hubski
 Instapaper
 Linktree
-Minecraft
+LushStories
 ObservableHQ
 Odysee
 PCGamer
@@ -26,8 +26,8 @@ RocketTube
 Scribd
 Shelf
 SlideShare
-Splice
 Spotify
+TikTok
 Trakt
 TryHackMe
 Velomania
