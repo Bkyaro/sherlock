@@ -3,19 +3,18 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Audiojungle
-BabyRu
+Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
 DeviantArt
 Discord.bio
-Flipboard
 GaiaOnline
 GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Itch.io
 Linktree
 ObservableHQ
 Odysee
@@ -44,4 +43,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
