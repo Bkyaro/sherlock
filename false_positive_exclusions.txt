@@ -11,12 +11,13 @@ Cracked Forum
 DeviantArt
 Discord.bio
 GaiaOnline
+GeeksforGeeks
+GitHub
 Hashnode
 Hubski
 Instapaper
 Kongregate
 Linktree
-LushStories
 Memrise
 Minecraft
 ObservableHQ
@@ -33,7 +34,6 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
-Velog
 Velomania
 Vero
 Wikipedia
