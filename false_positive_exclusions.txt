@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -5,7 +6,6 @@ Apple Discussions
 Archive.org
 Championat
 Chatujme.cz
-Codecademy
 Codolio
 Cracked Forum
 DMOJ
@@ -18,9 +18,7 @@ Hubski
 Instapaper
 Kongregate
 Linktree
-LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -47,5 +45,5 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+xHamster
